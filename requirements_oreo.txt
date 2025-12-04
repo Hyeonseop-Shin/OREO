@@ -1,0 +1,23 @@
+# OREO (Offline REasoning Optimization) Dependencies
+# Install with: pip install -r requirements_oreo.txt
+
+# Core deep learning (should already be installed)
+torch>=2.0.0
+numpy>=1.24.0
+
+# HuggingFace libraries for LLM support
+transformers>=4.36.0
+tokenizers>=0.15.0
+datasets>=2.14.0
+accelerate>=0.25.0
+
+# Tokenization
+sentencepiece>=0.1.99
+protobuf>=3.20.0
+
+# Progress bars and utilities
+tqdm>=4.65.0
+pyyaml>=6.0
+
+# For math evaluation
+sympy>=1.12
